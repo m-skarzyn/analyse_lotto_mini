@@ -1,0 +1,25 @@
+{
+  "csv_url": "https://www.wynikilotto.net.pl/download/mini_lotto.csv",
+  "separator": ",",
+  "encoding": "utf-8",
+  "date_format": "%d.%m.%Y",
+  "has_header": false,
+  "column_mapping_by_name": {
+    "ID_LOS": "numer_losowania",
+    "DATE_LOS": "data_losowania",
+    "L_1": "liczba_1",
+    "L_2": "liczba_2",
+    "L_3": "liczba_3",
+    "L_4": "liczba_4",
+    "L_5": "liczba_5"
+  },
+  "column_mapping_by_index": {
+    "ID_LOS": 0,
+    "DATE_LOS": 1,
+    "L_1": 2,
+    "L_2": 3,
+    "L_3": 4,
+    "L_4": 5,
+    "L_5": 6
+  }
+}
